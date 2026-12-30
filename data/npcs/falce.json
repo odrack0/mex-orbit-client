@@ -1,5 +1,5 @@
 {
-  "_comment": "Falce-09: criatura de simetria bilateral, cabeza de rapaz con pico en gancho, placas en pluma, dos alas caladas, cola de puas y cuatro patas segmentadas. Modelado por codigo en Blender (mex-orbit-art/tools/falce-volumenes.py), no generado. Solo en el bestiario: sin alta en npc_catalog.",
+  "_comment": "Falce-09: criatura de simetria bilateral, cabeza de rapaz con pico en gancho, placas en pluma, dos alas caladas, cola de puas y cuatro patas segmentadas. Modelado por codigo en Blender (mex-orbit-art/tools/falce-volumenes.py), no generado. En npc_catalog desde la migracion 2026.12.30.1 (4 en el 1-1, stats provisionales).",
   "code": "falce",
   "_screen_size": "PROVISIONAL: 190 px del pico a la punta de las alas (los ACI van de 150 a 190); de ancho queda en ~95.",
   "screen_size": 190,
