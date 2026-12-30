@@ -20,6 +20,6 @@
   "wings": {
     "cycle": 3.2
   },
-  "_model": "Malla por codigo del 29-dic-2026 (2.a version, espinas en hoz): 10 548 tris, una pieza, un material con 4 mapas de 1024 horneados. Plano en XZ, ojo hacia +Y. Sin marcadores. Diales: ver README de arte.",
+  "_model": "Malla por codigo del 29-dic-2026 (3.a version, espinas en hoz): 11 556 tris, una pieza, un material con 4 mapas de 1024 horneados. Plano en XZ, ojo hacia +Y. Sin marcadores. Diales: ver README de arte.",
   "model": "res://assets/npcs/erizo.glb"
 }
