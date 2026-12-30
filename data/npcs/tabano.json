@@ -1,5 +1,5 @@
 {
-  "_comment": "Tabano-07: caza de cuatro motores (dos grandes a popa, dos chicos bajo la proa), el mas duro y el mas rapido del 1-1 (migracion 2026.12.29.2). Modelado por piezas con codigo en Blender (mex-orbit-art/tools/tabano-volumenes.py, JUEGO=1), no generado. Es un NPC: se dio de alta por error como nave de jugador y se corrigio el mismo dia.",
+  "_comment": "Tabano-07: caza de cuatro motores (dos grandes a popa, dos chicos bajo la proa), el mas duro del 1-1 (migracion 2026.12.29.2; velocidad 300 desde la 2026.12.29.4, para que la Phoenix lo alcance). Modelado por piezas con codigo en Blender (mex-orbit-art/tools/tabano-volumenes.py, JUEGO=1), no generado. Es un NPC: se dio de alta por error como nave de jugador y se corrigio el mismo dia.",
   "code": "tabano",
   "_screen_size": "170: mide 170 x 107 px de huella (los ACI van de 150 a 190).",
   "screen_size": 170,
