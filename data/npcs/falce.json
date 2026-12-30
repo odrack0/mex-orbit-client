@@ -20,6 +20,6 @@
   "wings": {
     "cycle": 2.6
   },
-  "_model": "Malla por codigo del 30-dic-2026: 6 580 tris, una pieza, un material con 4 mapas de 1024 horneados. Pico a -Z sin giro extra. Sin marcadores. Diales: ver README de arte.",
+  "_model": "Malla por codigo del 30-dic-2026 (2.a version, placas anchas y cresta alta): 7 252 tris, una pieza, un material con 4 mapas de 1024 horneados. Pico a -Z sin giro extra. Sin marcadores. Diales: ver README de arte.",
   "model": "res://assets/npcs/falce.glb"
 }
