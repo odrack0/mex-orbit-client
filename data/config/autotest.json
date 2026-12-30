@@ -17,7 +17,8 @@
     "aci-05",
     "tabano",
     "erizo",
-    "falce"
+    "falce",
+    "bastion"
   ],
   "_bestiary": "Bichos a los que se les toma retrato de QA (uno por especie); agregar un alien = agregarlo aqui.",
   "prey": [

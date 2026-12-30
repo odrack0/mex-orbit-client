@@ -1,0 +1,25 @@
+{
+  "_comment": "Bastion-10: maquina de simetria radial, chasis de dos discos con ranura de luz, torre hexagonal con reactor arriba, tres placas de blindaje y seis patas en pua. Modelado por codigo en Blender (mex-orbit-art/tools/bastion-volumenes.py), no generado. Solo en el bestiario: sin alta en npc_catalog.",
+  "code": "bastion",
+  "_screen_size": "PROVISIONAL: 180 px de punta a punta de las puas (los ACI van de 150 a 190).",
+  "screen_size": 180,
+  "click_radius": 60,
+  "_spin": "steps 0 = giro continuo. 50 grados/s: es una torre pesada, gira despacio.",
+  "turn": {
+    "steps": 0,
+    "deg_per_sec": 50
+  },
+  "_pulse": "Respiracion (mode wave) de lo que emite: el reactor hexagonal de arriba, la ranura del chasis y los tres pilotos de cada panel. El minimo no lo apaga. Ciclo 2.8 s (wings.cycle).",
+  "pulse": {
+    "mode": "wave",
+    "min_intensity": 0.5,
+    "max_intensity": 3.0,
+    "sharpness": 1.6
+  },
+  "_wings": "Sin esqueleto: solo el reloj del pulso.",
+  "wings": {
+    "cycle": 2.8
+  },
+  "_model": "Malla por codigo del 30-dic-2026: 1 732 tris, una pieza, un material con 4 mapas de 1024 horneados. Frente a -Z sin giro extra. Sin marcadores. Diales: ver README de arte.",
+  "model": "res://assets/npcs/bastion.glb"
+}
