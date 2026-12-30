@@ -1,0 +1,25 @@
+{
+  "_comment": "Erizo-08: criatura organica de simetria radial, ocho espinas (cuatro largas y cuatro cortas), caparazon de petalos en espiral y un ojo en cupula. Modelado por codigo en Blender (mex-orbit-art/tools/erizo-volumenes.py), no generado. TODAVIA NO esta en npc_catalog: esta ficha solo sirve para el bestiario y las escenas de tests/.",
+  "code": "erizo",
+  "_screen_size": "PROVISIONAL: 180 px de punta a punta de las espinas largas (los ACI van de 150 a 190).",
+  "screen_size": 180,
+  "click_radius": 60,
+  "_spin": "steps 0 = giro continuo. Es radial, no tiene proa: gira despacio.",
+  "turn": {
+    "steps": 0,
+    "deg_per_sec": 60
+  },
+  "_pulse": "Bioluminiscencia que respira (mode wave): venas de las espinas, puntos del caparazon y estrellas del ojo. El minimo no las apaga. Ciclo 3.2 s (wings.cycle), mas lento que las maquinas ACI.",
+  "pulse": {
+    "mode": "wave",
+    "min_intensity": 0.4,
+    "max_intensity": 3.0,
+    "sharpness": 1.6
+  },
+  "_wings": "Sin alas ni esqueleto: solo el reloj del pulso.",
+  "wings": {
+    "cycle": 3.2
+  },
+  "_model": "Malla por codigo del 29-dic-2026: 9 412 tris, una pieza, un material con 4 mapas de 1024 horneados. Plano en XZ, ojo hacia +Y. Sin marcadores. Diales: ver README de arte.",
+  "model": "res://assets/npcs/erizo.glb"
+}
