@@ -1,0 +1,25 @@
+{
+  "_comment": "Tenaza-11: maquina bilateral, dos pinzas a proa, casco con seis modulos blindados de nucleo en rombo, canal de luz central y motores a popa. Modelado por codigo en Blender (mex-orbit-art/tools/tenaza-volumenes.py), no generado. Solo en el bestiario: sin alta en npc_catalog.",
+  "code": "tenaza",
+  "_screen_size": "PROVISIONAL: 190 px de la punta de las pinzas a las toberas (los ACI van de 150 a 190).",
+  "screen_size": 190,
+  "click_radius": 55,
+  "_spin": "steps 0 = giro continuo. 90 grados/s: pesado, pero tiene proa y la apunta.",
+  "turn": {
+    "steps": 0,
+    "deg_per_sec": 90
+  },
+  "_pulse": "Respiracion (mode wave) de lo que emite: los seis rombos, el canal central, las rendijas de los costados y las toberas. El minimo no lo apaga. Ciclo 2.4 s (wings.cycle).",
+  "pulse": {
+    "mode": "wave",
+    "min_intensity": 0.5,
+    "max_intensity": 3.0,
+    "sharpness": 1.6
+  },
+  "_wings": "Sin esqueleto: solo el reloj del pulso.",
+  "wings": {
+    "cycle": 2.4
+  },
+  "_model": "Malla por codigo del 30-dic-2026: 1 004 tris, una pieza, un material con 4 mapas de 1024 horneados. Frente a -Z sin giro extra. Sin marcadores. Diales: ver README de arte.",
+  "model": "res://assets/npcs/tenaza.glb"
+}
