@@ -1,0 +1,25 @@
+{
+  "_comment": "Falce-09: criatura de simetria bilateral, cabeza de rapaz con pico en gancho, placas en pluma, dos alas caladas, cola de puas y cuatro patas segmentadas. Modelado por codigo en Blender (mex-orbit-art/tools/falce-volumenes.py), no generado. Solo en el bestiario: sin alta en npc_catalog.",
+  "code": "falce",
+  "_screen_size": "PROVISIONAL: 190 px del pico a la punta de las alas (los ACI van de 150 a 190); de ancho queda en ~95.",
+  "screen_size": 190,
+  "click_radius": 55,
+  "_spin": "steps 0 = giro continuo. 120 grados/s: tiene proa (el pico) y vira vivo, es un depredador.",
+  "turn": {
+    "steps": 0,
+    "deg_per_sec": 120
+  },
+  "_pulse": "Respiracion (mode wave) de lo que emite: ojos, branquias y la franja turquesa de las aletas. El minimo no las apaga. Ciclo 2.6 s (wings.cycle).",
+  "pulse": {
+    "mode": "wave",
+    "min_intensity": 0.5,
+    "max_intensity": 3.0,
+    "sharpness": 1.6
+  },
+  "_wings": "Sin esqueleto: solo el reloj del pulso.",
+  "wings": {
+    "cycle": 2.6
+  },
+  "_model": "Malla por codigo del 30-dic-2026: 6 580 tris, una pieza, un material con 4 mapas de 1024 horneados. Pico a -Z sin giro extra. Sin marcadores. Diales: ver README de arte.",
+  "model": "res://assets/npcs/falce.glb"
+}
