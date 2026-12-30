@@ -1,5 +1,5 @@
 {
-  "_comment": "Erizo-08: criatura organica de simetria radial, ocho espinas (cuatro largas y cuatro cortas), caparazon de petalos en espiral y un ojo en cupula. Modelado por codigo en Blender (mex-orbit-art/tools/erizo-volumenes.py), no generado. TODAVIA NO esta en npc_catalog: esta ficha solo sirve para el bestiario y las escenas de tests/.",
+  "_comment": "Erizo-08: criatura organica de simetria radial, ocho espinas (cuatro largas y cuatro cortas), caparazon de petalos en espiral y un ojo en cupula. Modelado por codigo en Blender (mex-orbit-art/tools/erizo-volumenes.py), no generado. En npc_catalog desde la migracion 2026.12.29.5 (6 en el 1-1, stats provisionales).",
   "code": "erizo",
   "_screen_size": "PROVISIONAL: 180 px de punta a punta de las espinas largas (los ACI van de 150 a 190).",
   "screen_size": 180,
