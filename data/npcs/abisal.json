@@ -1,0 +1,25 @@
+{
+  "_comment": "Abisal-12: un bicho de quitina dentro de una coraza. Cabeza con dos garras y dientes a proa, anillo blindado con cinco modulos y dos aletas, cuello de tendones con cuatro mangueras, vaina de popa con dos toberas. Modelado por codigo en Blender (mex-orbit-art/tools/abisal-volumenes.py), no generado. Solo en el bestiario: sin alta en npc_catalog.",
+  "code": "abisal",
+  "_screen_size": "PROVISIONAL: 200 px de la punta de las garras a las toberas (los ACI van de 150 a 190). Es largo y estrecho: con menos, el cuello no se lee.",
+  "screen_size": 200,
+  "click_radius": 55,
+  "_spin": "steps 0 = giro continuo. 80 grados/s: largo y pesado, pero tiene proa y la apunta.",
+  "turn": {
+    "steps": 0,
+    "deg_per_sec": 80
+  },
+  "_pulse": "Respiracion (mode wave) de lo que emite: las ventanas de los modulos y de la vaina, las rendijas y el fondo de las toberas, y los ojos. El minimo no lo apaga. Ciclo 2.6 s (wings.cycle).",
+  "pulse": {
+    "mode": "wave",
+    "min_intensity": 0.5,
+    "max_intensity": 3.0,
+    "sharpness": 1.6
+  },
+  "_wings": "Sin esqueleto: solo el reloj del pulso.",
+  "wings": {
+    "cycle": 2.6
+  },
+  "_model": "Malla por codigo del 30-dic-2026: 2 352 tris, una pieza, un material con 4 mapas de 1024 horneados. Frente a -Z sin giro extra. Sin marcadores. Diales: ver README de arte.",
+  "model": "res://assets/npcs/abisal.glb"
+}
