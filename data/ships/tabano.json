@@ -1,0 +1,12 @@
+{
+  "_comment": "Tabano-07: caza de cuatro motores (dos grandes a popa, dos chicos bajo la proa). Modelado por piezas con codigo en Blender (mex-orbit-art/tools/tabano-volumenes.py, JUEGO=1), no generado: sin texturas, una malla por material. Todavia NO esta en el catalogo del server: esta ficha solo sirve para verlo en las escenas de tests/.",
+  "code": "tabano",
+  "model": "res://assets/ships/tabano.glb",
+  "_screen_size": "PROVISIONAL (la Phoenix va a 141). Hay que decidirlo antes de afinar el presupuesto de triangulos: la norma low-poly mide la densidad contra este numero.",
+  "screen_size": 170,
+  "click_radius": 58,
+  "_trail": "Naranja, el mismo de la emision del casco (visor, rejillas y ranuras del lomo).",
+  "engine_trail": {
+    "color": "FF5A1E"
+  }
+}

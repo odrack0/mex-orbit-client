@@ -104,6 +104,7 @@ var _heading := Vector2.RIGHT
 var _cut := true
 var _label: Label
 var _shot := ""
+var _ship_model := SHIP_MODEL      # --ship=<code>: otra nave de assets/ships/ (p. ej. tabano)
 var _seconds := 1.5
 var _t := 0.0
 var _no_relief := false
@@ -221,6 +222,8 @@ func _ready() -> void:
 			zoom = float(arg.trim_prefix("--zoom="))
 		elif arg.begins_with("--heading="):
 			_heading = Vector2.RIGHT.rotated(deg_to_rad(float(arg.trim_prefix("--heading="))))
+		elif arg.begins_with("--ship="):
+			_ship_model = "res://assets/ships/%s.glb" % arg.trim_prefix("--ship=")
 		elif arg.begins_with("--shot="):
 			_shot = arg.trim_prefix("--shot=")
 		elif arg.begins_with("--seconds="):
@@ -299,7 +302,7 @@ func _ready() -> void:
 
 	_ship = Node3D.new()
 	_stage.add_child(_ship)
-	var model: Node3D = (load(SHIP_MODEL) as PackedScene).instantiate()
+	var model: Node3D = (load(_ship_model) as PackedScene).instantiate()
 	model.scale = Vector3.ONE * (SHIP_SIZE / AssetDefs.extent_3d(model))
 	_ship.add_child(model)
 
