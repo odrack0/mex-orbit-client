@@ -1,0 +1,29 @@
+{
+  "_comment": "Tabano-07: caza de cuatro motores (dos grandes a popa, dos chicos bajo la proa), el mas duro y el mas rapido del 1-1 (migracion 2026.12.29.2). Modelado por piezas con codigo en Blender (mex-orbit-art/tools/tabano-volumenes.py, JUEGO=1), no generado. Es un NPC: se dio de alta por error como nave de jugador y se corrigio el mismo dia.",
+  "code": "tabano",
+  "_screen_size": "170: mide 170 x 107 px de huella (los ACI van de 150 a 190).",
+  "screen_size": 170,
+  "click_radius": 58,
+  "_spin": "steps 0 = giro continuo. 140 grados/s: vira mas vivo que los ACI (80-120), es un caza.",
+  "turn": {
+    "steps": 0,
+    "deg_per_sec": 140
+  },
+  "_pulse": "Respiracion suave: la emision son lamas y visor naranjas, pocas y pequenas; el minimo no las apaga del todo para que no parezca averiado. Ciclo 2.4 s (wings.cycle).",
+  "pulse": {
+    "mode": "wave",
+    "min_intensity": 0.6,
+    "max_intensity": 3.0,
+    "sharpness": 1.6
+  },
+  "_wings": "Sin alas: solo el reloj del pulso.",
+  "wings": {
+    "cycle": 2.4
+  },
+  "_trail": "Naranja, el mismo de la emision del casco. Las llamas salen de los marcadores tobera_1..4 del GLB y solo se montan con la calidad `engine` >= 1 (un emisor por NPC es lo que escala).",
+  "engine_trail": {
+    "color": "FF5A1E"
+  },
+  "_model": "Malla por codigo del 29-dic-2026: 9 996 tris, 5 piezas (cuerpo + 4 helices), un material con 4 mapas de 1024 horneados (atlas en espejo, 99 px por unidad). Proa a -Z sin giro extra. Marcadores tobera_1..4 y canon_izq/der. Diales: ver README de arte.",
+  "model": "res://assets/npcs/tabano.glb"
+}

@@ -14,14 +14,14 @@
     "aci-02",
     "aci-03",
     "aci-04",
-    "aci-05"
+    "aci-05",
+    "tabano"
   ],
   "_bestiary": "Bichos a los que se les toma retrato de QA (uno por especie); agregar un alien = agregarlo aqui.",
   "prey": [
-    "aci-01",
-    "aci-02"
+    "tabano"
   ],
-  "_prey": "Especies que caza el loop. Desde 2026.09.03.1 el 1-1 solo tiene la serie ACI (antes vex/vexor).",
+  "_prey": "Especies que caza el loop. Desde 2026.12.29.3 el 1-1 solo tiene el Tabano (antes aci-01/aci-02, y antes vex/vexor).",
   "timeouts": {
     "_comment": "Techo de reloj de cada modo; al pasarse se captura y se sale con codigo 1.",
     "loop_sec": 190.0,
@@ -98,7 +98,7 @@
     "zoom_wait_sec": 0.4,
     "_waits": "Asiento antes de las capturas de ajustes, ventanas y zoom.",
     "minimap_max_deformation": 0.02,
-    "_minimap_max_deformation": "§8: el minimapa nunca se deforma; tolerancia por paso de zoom.",
+    "_minimap_max_deformation": "Â§8: el minimapa nunca se deforma; tolerancia por paso de zoom.",
     "minimap_zoom_step": 2,
     "_minimap_zoom_step": "Paso de zoom en el que se deja el minimapa para la captura de ventanas."
   },

@@ -104,7 +104,7 @@ var _heading := Vector2.RIGHT
 var _cut := true
 var _label: Label
 var _shot := ""
-var _ship_model := SHIP_MODEL      # --ship=<code>: otra nave de assets/ships/ (p. ej. tabano)
+var _ship_model := SHIP_MODEL      # --ship=<code>: otra nave de assets/ships/
 var _seconds := 1.5
 var _t := 0.0
 var _no_relief := false

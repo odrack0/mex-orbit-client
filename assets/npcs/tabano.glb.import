@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://b4ruux0ps6bpw"
-path="res://.godot/imported/tabano.glb-7895ed32251632405a0f5e8dd3373684.scn"
+uid="uid://tm1yi27u2h5i"
+path="res://.godot/imported/tabano.glb-35338cdb983525fd269eea4c7dbc3139.scn"
 
 [deps]
 
-source_file="res://assets/ships/tabano.glb"
-dest_files=["res://.godot/imported/tabano.glb-7895ed32251632405a0f5e8dd3373684.scn"]
+source_file="res://assets/npcs/tabano.glb"
+dest_files=["res://.godot/imported/tabano.glb-35338cdb983525fd269eea4c7dbc3139.scn"]
 
 [params]
 

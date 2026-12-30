@@ -1535,7 +1535,7 @@ En el banco: click = ir ahí · `W` avanzar · `S` frenar · `A`/`D` girar · `Q
 un bicho = seleccionar (otra vez = atacar) · `TAB` = siguiente · `ESPACIO` = atacar / parar. En persecución se vuela con clicks como en DarkOrbit (la cámara no gira sola), el botón derecho gira
 la cámara, `G` decide si al atacar sigue al objetivo, `1`/`2` y `3`/`4` son diales en vivo y `X` los
 devuelve a fábrica.
-Argumentos: `--ship=<code>` (otra nave de `assets/ships/`, p. ej. `tabano`; sin él, la Phoenix), `--at=x,y`, `--zoom=`, `--heading=`, `--cam=chase`, `--pitch=`, `--variant=rocks|trench`,
+Argumentos: `--ship=<code>` (otra nave de `assets/ships/`; sin él, la Phoenix), `--at=x,y`, `--zoom=`, `--heading=`, `--cam=chase`, `--pitch=`, `--variant=rocks|trench`,
 `--fight` (ataca sola al más cercano; `--fight=N` al bicho N), `--shot=ruta` (captura y sale),
 `--seconds=`, `--cut=0`, `--relief=0` (la línea base), `--follow=0`
 (altura fija), `--dest=x,y` (vuela ahí sola y al salir imprime `FINAL: pos … altura … BLOQUEADA|libre`:

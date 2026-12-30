@@ -2,19 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://byovqks51v4g5"
-path="res://.godot/imported/tabano_metallic_roughness.jpg-73c878fef357b06b6866aa070576809d.ctex"
+uid="uid://cgqroers6p5vm"
+path="res://.godot/imported/tabano_emissive.jpg-a531f0159ded3fc9cb44bc76fa91e9d7.ctex"
 metadata={
 "vram_texture": false
-}
-generator_parameters={
-"md5": "d1ce4c5cd90c12ee893209d63aa1771d"
 }
 
 [deps]
 
-source_file="res://assets/ships/tabano_metallic_roughness.jpg"
-dest_files=["res://.godot/imported/tabano_metallic_roughness.jpg-73c878fef357b06b6866aa070576809d.ctex"]
+source_file="res://assets/npcs/tabano_emissive.jpg"
+dest_files=["res://.godot/imported/tabano_emissive.jpg-a531f0159ded3fc9cb44bc76fa91e9d7.ctex"]
 
 [params]
 
