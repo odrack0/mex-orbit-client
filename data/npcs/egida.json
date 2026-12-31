@@ -1,0 +1,25 @@
+{
+  "_comment": "Egida-17: maquina bilateral. Escudo en media luna a proa (placa blanca con raya roja sobre casco azul), reactor de cupula ambar en el centro y dos brazos largos a popa, articulados, con un propulsor en cada punta. Modelado por codigo en Blender (mex-orbit-art/tools/egida-volumenes.py), no generado. Solo en el bestiario: sin alta en npc_catalog.",
+  "code": "egida",
+  "_screen_size": "PROVISIONAL: 200 px del frente del escudo a los propulsores (los ACI van de 150 a 190).",
+  "screen_size": 200,
+  "click_radius": 55,
+  "_spin": "steps 0 = giro continuo. 80 grados/s: pesado, pero tiene proa (el escudo) y la apunta.",
+  "turn": {
+    "steps": 0,
+    "deg_per_sec": 80
+  },
+  "_pulse": "Respiracion (mode wave) de lo que emite: la cupula del reactor y los dos propulsores. El minimo no lo apaga. Ciclo 2.6 s (wings.cycle).",
+  "pulse": {
+    "mode": "wave",
+    "min_intensity": 0.5,
+    "max_intensity": 2.6,
+    "sharpness": 1.6
+  },
+  "_wings": "Sin esqueleto: solo el reloj del pulso.",
+  "wings": {
+    "cycle": 2.6
+  },
+  "_model": "Malla por codigo del 31-dic-2026: 2 016 tris, una malla, un material con 4 mapas de 1024 horneados. Frente (el escudo) a -Z sin giro extra. Sin marcadores. Diales: ver README de arte.",
+  "model": "res://assets/npcs/egida.glb"
+}
