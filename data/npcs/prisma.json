@@ -1,5 +1,5 @@
 {
-  "_comment": "Prisma-15: bicho mineral. Racimo de cristales de hielo que irradian de un nucleo (octaedro azul oscuro con un rayo cian), un cristal grande en diagonal y tres octaedros satelite alrededor. Modelado por codigo en Blender (mex-orbit-art/tools/prisma-volumenes.py), no generado. Solo en el bestiario: sin alta en npc_catalog.",
+  "_comment": "Prisma-15: bicho mineral. Racimo de cristales de hielo que irradian de un nucleo (octaedro azul oscuro con un rayo cian), un cristal grande en diagonal y tres octaedros satelite alrededor. Modelado por codigo en Blender (mex-orbit-art/tools/prisma-volumenes.py), no generado. En npc_catalog desde la migracion 2026.12.31.2 (3 en el 1-1, stats provisionales).",
   "code": "prisma",
   "_screen_size": "PROVISIONAL: 200 px de ancho (de punta a punta de las agujas cardinales; los ACI van de 150 a 190).",
   "screen_size": 200,
