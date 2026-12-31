@@ -1,0 +1,25 @@
+{
+  "_comment": "Prisma-15: bicho mineral. Racimo de cristales de hielo que irradian de un nucleo (octaedro azul oscuro con un rayo cian), un cristal grande en diagonal y tres octaedros satelite alrededor. Modelado por codigo en Blender (mex-orbit-art/tools/prisma-volumenes.py), no generado. Solo en el bestiario: sin alta en npc_catalog.",
+  "code": "prisma",
+  "_screen_size": "PROVISIONAL: 200 px de ancho (de punta a punta de las agujas cardinales; los ACI van de 150 a 190).",
+  "screen_size": 200,
+  "click_radius": 60,
+  "_spin": "steps 0 = giro continuo. 50 grados/s: es un racimo sin proa; gira despacio.",
+  "turn": {
+    "steps": 0,
+    "deg_per_sec": 50
+  },
+  "_pulse": "Respiracion (mode wave) de lo que emite: el rayo y el brillo del nucleo, el corazon de los satelites y el resplandor azul de la base de cada aguja. El minimo no lo apaga. Ciclo 2.4 s (wings.cycle).",
+  "pulse": {
+    "mode": "wave",
+    "min_intensity": 0.5,
+    "max_intensity": 2.6,
+    "sharpness": 1.8
+  },
+  "_wings": "Sin esqueleto: solo el reloj del pulso.",
+  "wings": {
+    "cycle": 2.4
+  },
+  "_model": "Malla por codigo del 31-dic-2026: 2 196 tris, una malla (el nucleo, las agujas y los tres satelites sueltos), sombreado plano, un material con 4 mapas de 1024 horneados. Pivote en el centro de la caja. Sin marcadores. Diales: ver README de arte.",
+  "model": "res://assets/npcs/prisma.glb"
+}
