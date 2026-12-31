@@ -1,5 +1,5 @@
 {
-  "_comment": "Monolito-18: maquina, un cubo de blindaje oscuro en franjas con ventanas de luz, esquineras de marfil con doble raya roja, tiras de luz ambar en las cuatro aristas verticales, reactor de cupula ambar arriba con cuatro vigas en aspa y una compuerta por cara (la de proa abierta: el hangar). Las Egidas son sus protectoras. Modelado por codigo en Blender (mex-orbit-art/tools/monolito-volumenes.py), no generado. Solo en el bestiario: sin alta en npc_catalog.",
+  "_comment": "Monolito-18: maquina, un cubo de blindaje oscuro en franjas con ventanas de luz, esquineras de marfil con doble raya roja, tiras de luz ambar en las cuatro aristas verticales, reactor de cupula ambar arriba con cuatro vigas en aspa y una compuerta por cara (la de proa abierta: el hangar). Las Egidas son sus protectoras. Modelado por codigo en Blender (mex-orbit-art/tools/monolito-volumenes.py), no generado. Alta en dev: migracion 2026.12.31.5 (2 en el 1-1, numeros provisionales, sin escolta de Egidas).",
   "code": "monolito",
   "_screen_size": "PROVISIONAL: 230 px de lado a lado (es el mas grande de los hechos por codigo; los ACI van de 150 a 190).",
   "screen_size": 230,
