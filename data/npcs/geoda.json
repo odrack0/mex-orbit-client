@@ -1,0 +1,25 @@
+{
+  "_comment": "Geoda-16: bicho mineral. Cascara de roca abierta por arriba que deja ver una cavidad azul con un nucleo de luz; placas de roca blanca en remolino alrededor de la boca y una corona de agujas de cristal, con dos grandes a proa y a popa. Modelado por codigo en Blender (mex-orbit-art/tools/geoda-volumenes.py), no generado. Solo en el bestiario: sin alta en npc_catalog.",
+  "code": "geoda",
+  "_screen_size": "PROVISIONAL: 200 px de largo (de punta a punta de las dos agujas grandes; los ACI van de 150 a 190).",
+  "screen_size": 200,
+  "click_radius": 60,
+  "_spin": "steps 0 = giro continuo. 55 grados/s: es casi radial; gira despacio.",
+  "turn": {
+    "steps": 0,
+    "deg_per_sec": 55
+  },
+  "_pulse": "Respiracion (mode wave) de lo que emite: el nucleo, la cavidad y el resplandor azul de la base de cada aguja. El minimo no lo apaga. Ciclo 2.8 s (wings.cycle).",
+  "pulse": {
+    "mode": "wave",
+    "min_intensity": 0.5,
+    "max_intensity": 2.6,
+    "sharpness": 1.6
+  },
+  "_wings": "Sin esqueleto: solo el reloj del pulso.",
+  "wings": {
+    "cycle": 2.8
+  },
+  "_model": "Malla por codigo del 31-dic-2026: 2 378 tris, una malla, sombreado plano, un material con 4 mapas de 1024 horneados. La boca mira arriba (a la camara); una aguja grande a -Z sin giro extra. Pivote en el centro de la caja. Sin marcadores. Diales: ver README de arte.",
+  "model": "res://assets/npcs/geoda.glb"
+}
