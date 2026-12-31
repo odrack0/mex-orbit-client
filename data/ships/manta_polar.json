@@ -1,0 +1,13 @@
+{
+  "_comment": "Manta Polar (diseno polar: plata con paneles azul marino, rosas de los vientos y luces cian). La Manta es UNA geometria con tres disenos (manta, manta_fuego, manta_polar): la malla es identica y solo cambia la pintura. Modelada por codigo en Blender (mex-orbit-art/tools/manta-volumenes.py, DISENO=base|fuego|polar). SIN alta en el server todavia: esta ficha no la usa ninguna cuenta.",
+  "code": "manta_polar",
+  "_model": "Malla por codigo del 31-dic-2026: 2 236 tris, una malla, un material con 4 mapas de 1024 horneados. Proa a -Z sin giro extra. Pivote en el centro de la caja. Marcadores en el GLB: tobera_1 / tobera_2 (su escala es el ancho de la boca) y canon_izq / canon_der. Diales: ver README de arte.",
+  "model": "res://assets/ships/manta_polar.glb",
+  "_screen_size": "PROVISIONAL: el mismo tamano que la Phoenix (141).",
+  "screen_size": 141,
+  "click_radius": 48,
+  "_trail": "Solo LLAMA por tobera; de engine_trail se usa el color.",
+  "engine_trail": {
+    "color": "5FE0FF"
+  }
+}
