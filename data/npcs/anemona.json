@@ -20,6 +20,6 @@
   "wings": {
     "cycle": 3.4
   },
-  "_model": "Malla por codigo del 30-dic-2026: 3 484 tris, una pieza, un material con 4 mapas de 1024 horneados. Simetrica en X y en Y; pivote en el eje de la boca. Sin marcadores. Diales: ver README de arte.",
+  "_model": "Malla por codigo del 30-dic-2026: 3 764 tris, una pieza, un material con 4 mapas de 1024 horneados. Simetrica en X y en Y; pivote en el eje de la boca. Sin marcadores. Diales: ver README de arte.",
   "model": "res://assets/npcs/anemona.glb"
 }
