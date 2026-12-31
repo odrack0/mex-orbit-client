@@ -20,6 +20,6 @@
   "wings": {
     "cycle": 2.8
   },
-  "_model": "Malla por codigo del 31-dic-2026: 2 378 tris, una malla, sombreado plano, un material con 4 mapas de 1024 horneados. La boca mira arriba (a la camara); una aguja grande a -Z sin giro extra. Pivote en el centro de la caja. Sin marcadores. Diales: ver README de arte.",
+  "_model": "Malla por codigo del 31-dic-2026 (2.a pasada): 2 560 tris, una malla, sombreado plano, un material con 4 mapas de 1024 horneados. La boca mira arriba (a la camara); una aguja grande a -Z sin giro extra. Pivote en el centro de la caja. Sin marcadores. Diales: ver README de arte.",
   "model": "res://assets/npcs/geoda.glb"
 }
