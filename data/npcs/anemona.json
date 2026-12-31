@@ -1,5 +1,5 @@
 {
-  "_comment": "Anemona-14: bicho organico radial. Cupula de membrana gris azulada con una roseta de diez petalos alrededor de la boca, ocho bulbos de luz ambar en tallo y cuatro tentaculos con cilios que acaban en gancho. Modelado por codigo en Blender (mex-orbit-art/tools/anemona-volumenes.py), no generado. Solo en el bestiario: sin alta en npc_catalog.",
+  "_comment": "Anemona-14: bicho organico radial. Cupula de membrana gris azulada con una roseta de diez petalos alrededor de la boca, ocho bulbos de luz ambar en tallo y cuatro tentaculos con cilios que acaban en gancho. Modelado por codigo en Blender (mex-orbit-art/tools/anemona-volumenes.py), no generado. En npc_catalog desde la migracion 2026.12.31.1 (3 en el 1-1, stats provisionales).",
   "code": "anemona",
   "_screen_size": "PROVISIONAL: 200 px de ancho (de gancho a gancho; los ACI van de 150 a 190).",
   "screen_size": 200,
