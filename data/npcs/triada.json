@@ -20,6 +20,6 @@
   "wings": {
     "cycle": 3.0
   },
-  "_model": "Malla por codigo del 30-dic-2026: 2 390 tris, una pieza, un material con 4 mapas de 1024 horneados. Un brazo a -Z sin giro extra. Pivote en el centro de la caja: el ojo queda algo a proa. Sin marcadores. Diales: ver README de arte.",
+  "_model": "Malla por codigo del 30-dic-2026: 3 002 tris, una pieza, un material con 4 mapas de 1024 horneados. Un brazo a -Z sin giro extra. Pivote en el centro de la caja: el ojo queda algo a proa. Sin marcadores. Diales: ver README de arte.",
   "model": "res://assets/npcs/triada.glb"
 }
