@@ -1,0 +1,25 @@
+{
+  "_comment": "Monolito-18: maquina, un cubo de blindaje oscuro en franjas con ventanas de luz, esquineras de marfil con doble raya roja, tiras de luz ambar en las cuatro aristas verticales, reactor de cupula ambar arriba con cuatro vigas en aspa y una compuerta por cara (la de proa abierta: el hangar). Las Egidas son sus protectoras. Modelado por codigo en Blender (mex-orbit-art/tools/monolito-volumenes.py), no generado. Solo en el bestiario: sin alta en npc_catalog.",
+  "code": "monolito",
+  "_screen_size": "PROVISIONAL: 230 px de lado a lado (es el mas grande de los hechos por codigo; los ACI van de 150 a 190).",
+  "screen_size": 230,
+  "click_radius": 70,
+  "_spin": "steps 0 = giro continuo. 30 grados/s: es un bloque, gira muy despacio.",
+  "turn": {
+    "steps": 0,
+    "deg_per_sec": 30
+  },
+  "_pulse": "Respiracion (mode wave) de lo que emite: la cupula del reactor, las tiras de las aristas, las ventanas y el hangar. El minimo no lo apaga. Ciclo 3.2 s (wings.cycle).",
+  "pulse": {
+    "mode": "wave",
+    "min_intensity": 0.5,
+    "max_intensity": 2.4,
+    "sharpness": 1.6
+  },
+  "_wings": "Sin esqueleto: solo el reloj del pulso.",
+  "wings": {
+    "cycle": 3.2
+  },
+  "_model": "Malla por codigo del 31-dic-2026: 2 088 tris, una malla, un material con 4 mapas de 1024 horneados. El hangar abierto mira a -Z sin giro extra. Pivote en el centro de la caja. Sin marcadores. Diales: ver README de arte.",
+  "model": "res://assets/npcs/monolito.glb"
+}

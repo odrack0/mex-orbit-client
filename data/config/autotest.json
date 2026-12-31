@@ -25,7 +25,8 @@
     "anemona",
     "prisma",
     "geoda",
-    "egida"
+    "egida",
+    "monolito"
   ],
   "_bestiary": "Bichos a los que se les toma retrato de QA (uno por especie); agregar un alien = agregarlo aqui.",
   "prey": [
@@ -35,7 +36,7 @@
   "timeouts": {
     "_comment": "Techo de reloj de cada modo; al pasarse se captura y se sale con codigo 1.",
     "loop_sec": 190.0,
-    "bestiary_sec": 60.0,
+    "bestiary_sec": 90.0,
     "jump_sec": 150.0
   },
   "flight": {
