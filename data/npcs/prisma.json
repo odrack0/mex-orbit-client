@@ -20,6 +20,6 @@
   "wings": {
     "cycle": 2.4
   },
-  "_model": "Malla por codigo del 31-dic-2026: 2 196 tris, una malla (el nucleo, las agujas y los tres satelites sueltos), sombreado plano, un material con 4 mapas de 1024 horneados. Pivote en el centro de la caja. Sin marcadores. Diales: ver README de arte.",
+  "_model": "Malla por codigo del 31-dic-2026: 2 128 tris, una malla (el nucleo, las agujas y los tres satelites sueltos), sombreado plano, un material con 4 mapas de 1024 horneados. Pivote en el centro de la caja. Sin marcadores. Diales: ver README de arte.",
   "model": "res://assets/npcs/prisma.glb"
 }
