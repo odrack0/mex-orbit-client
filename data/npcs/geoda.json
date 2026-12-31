@@ -1,5 +1,5 @@
 {
-  "_comment": "Geoda-16: bicho mineral. Cascara de roca abierta por arriba que deja ver una cavidad azul con un nucleo de luz; placas de roca blanca en remolino alrededor de la boca y una corona de agujas de cristal, con dos grandes a proa y a popa. Modelado por codigo en Blender (mex-orbit-art/tools/geoda-volumenes.py), no generado. Solo en el bestiario: sin alta en npc_catalog.",
+  "_comment": "Geoda-16: bicho mineral. Cascara de roca abierta por arriba que deja ver una cavidad azul con un nucleo de luz; placas de roca blanca en remolino alrededor de la boca y una corona de agujas de cristal, con dos grandes a proa y a popa. Modelado por codigo en Blender (mex-orbit-art/tools/geoda-volumenes.py), no generado. En npc_catalog desde la migracion 2026.12.31.3 (3 en el 1-1, stats provisionales).",
   "code": "geoda",
   "_screen_size": "PROVISIONAL: 200 px de largo (de punta a punta de las dos agujas grandes; los ACI van de 150 a 190).",
   "screen_size": 200,
