@@ -1,5 +1,5 @@
 {
-  "_comment": "Egida-17: maquina bilateral. Escudo en media luna a proa (placa blanca con raya roja sobre casco azul), reactor de cupula ambar en el centro y dos brazos largos a popa, articulados, con un propulsor en cada punta. Modelado por codigo en Blender (mex-orbit-art/tools/egida-volumenes.py), no generado. Solo en el bestiario: sin alta en npc_catalog.",
+  "_comment": "Egida-17: maquina bilateral. Escudo en media luna a proa (placa blanca con raya roja sobre casco azul), reactor de cupula ambar en el centro y dos brazos largos a popa, articulados, con un propulsor en cada punta. Modelado por codigo en Blender (mex-orbit-art/tools/egida-volumenes.py), no generado. En npc_catalog desde la migracion 2026.12.31.4 (3 en el 1-1, stats provisionales).",
   "code": "egida",
   "_screen_size": "PROVISIONAL: 200 px del frente del escudo a los propulsores (los ACI van de 150 a 190).",
   "screen_size": 200,
