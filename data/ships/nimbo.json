@@ -1,5 +1,5 @@
 {
-  "_comment": "Nimbo-03: la primera nave por codigo y la mas basica. Un huevo: panza negra acanalada, paneles rojos, banda de aluminio que envuelve la proa, cupula de cristal oscuro, cono de proa, un propulsor y dos aletas. Modelada por codigo en Blender (mex-orbit-art/tools/nimbo-volumenes.py), no generada. Solo en el cliente: sin alta en ship_catalog, ningun jugador la lleva todavia.",
+  "_comment": "Nimbo-03: la primera nave por codigo y la mas basica. Un huevo: panza negra acanalada, paneles rojos, banda de aluminio que envuelve la proa, cupula de cristal oscuro, cono de proa, un propulsor y dos aletas. Modelada por codigo en Blender (mex-orbit-art/tools/nimbo-volumenes.py), no generada. Alta en dev: migracion 2026.12.31.7 (numeros de la Phoenix, provisionales); las cuentas de dev la llevan activa.",
   "code": "nimbo",
   "_model": "Malla por codigo del 31-dic-2026: 1 732 tris, una malla, un material con 4 mapas de 1024 horneados. Proa a -Z sin giro extra. Pivote en el centro de la caja. Marcadores en el GLB: tobera_1 (su escala es el ancho de la boca) y canon_izq / canon_der. Diales: ver README de arte.",
   "model": "res://assets/ships/nimbo.glb",
