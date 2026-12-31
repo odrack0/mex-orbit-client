@@ -1,0 +1,25 @@
+{
+  "_comment": "Anemona-14: bicho organico radial. Cupula de membrana gris azulada con una roseta de diez petalos alrededor de la boca, ocho bulbos de luz ambar en tallo y cuatro tentaculos con cilios que acaban en gancho. Modelado por codigo en Blender (mex-orbit-art/tools/anemona-volumenes.py), no generado. Solo en el bestiario: sin alta en npc_catalog.",
+  "code": "anemona",
+  "_screen_size": "PROVISIONAL: 200 px de ancho (de gancho a gancho; los ACI van de 150 a 190).",
+  "screen_size": 200,
+  "click_radius": 60,
+  "_spin": "steps 0 = giro continuo. 60 grados/s: es radial, no tiene proa; gira despacio.",
+  "turn": {
+    "steps": 0,
+    "deg_per_sec": 60
+  },
+  "_pulse": "Respiracion (mode wave) de lo que emite: los ocho bulbos (resplandor ambar, venas amarillas, nucleo rojo) y las venas doradas de la membrana. El minimo no lo apaga. Ciclo 3.4 s (wings.cycle).",
+  "pulse": {
+    "mode": "wave",
+    "min_intensity": 0.5,
+    "max_intensity": 2.4,
+    "sharpness": 1.4
+  },
+  "_wings": "Sin esqueleto: solo el reloj del pulso.",
+  "wings": {
+    "cycle": 3.4
+  },
+  "_model": "Malla por codigo del 30-dic-2026: 2 484 tris, una pieza, un material con 4 mapas de 1024 horneados. Simetrica en X y en Y; pivote en el eje de la boca. Sin marcadores. Diales: ver README de arte.",
+  "model": "res://assets/npcs/anemona.glb"
+}
