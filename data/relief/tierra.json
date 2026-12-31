@@ -318,42 +318,42 @@
   "npcs": [
     {
       "_planeta": "TIERRA",
-      "code": "gravit",
+      "code": "erizo",
       "x": 16000,
       "y": 9500,
       "aggressive": false,
       "hp": 3000
     },
     {
-      "code": "gravit",
+      "code": "erizo",
       "x": 16600,
       "y": 10200,
       "aggressive": false,
       "hp": 3000
     },
     {
-      "code": "gravit",
+      "code": "erizo",
       "x": 15900,
       "y": 8300,
       "aggressive": false,
       "hp": 3000
     },
     {
-      "code": "gravit",
+      "code": "erizo",
       "x": 17000,
       "y": 10900,
       "aggressive": false,
       "hp": 3000
     },
     {
-      "code": "gravit",
+      "code": "erizo",
       "x": 16300,
       "y": 7600,
       "aggressive": false,
       "hp": 3000
     },
     {
-      "code": "gravon",
+      "code": "egida",
       "x": 19950,
       "y": 8300,
       "aggressive": false,
@@ -361,7 +361,7 @@
       "damage": 200
     },
     {
-      "code": "gravon",
+      "code": "egida",
       "x": 18500,
       "y": 10650,
       "aggressive": false,
@@ -369,35 +369,35 @@
       "damage": 200
     },
     {
-      "code": "ferox",
+      "code": "triada",
       "x": 17100,
       "y": 5350,
       "hp": 5000,
       "damage": 160
     },
     {
-      "code": "ferox",
+      "code": "triada",
       "x": 18800,
       "y": 5400,
       "hp": 5000,
       "damage": 160
     },
     {
-      "code": "ferox",
+      "code": "triada",
       "x": 19200,
       "y": 5250,
       "hp": 5000,
       "damage": 160
     },
     {
-      "code": "ferox",
+      "code": "triada",
       "x": 20300,
       "y": 5250,
       "hp": 5000,
       "damage": 160
     },
     {
-      "code": "gravon",
+      "code": "egida",
       "x": 21000,
       "y": 10600,
       "name": "Guardian",
@@ -407,14 +407,14 @@
     },
     {
       "_lugar": "ESPACIO: Cementerio de Naves",
-      "code": "aci-04",
+      "code": "abisal",
       "x": 24700,
       "y": 7100,
       "hp": 6500,
       "damage": 200
     },
     {
-      "code": "aci-04",
+      "code": "abisal",
       "x": 25400,
       "y": 7600,
       "hp": 6500,

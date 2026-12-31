@@ -15,12 +15,12 @@ extends Node
 
 # ---- lo que hace cada bicho ----
 const KITS := {
-	"vexor": ["charge"], "ferox": ["charge"], "vorax": ["charge"], "aci-03": ["charge"],
-	"skarn": ["slam"], "aci-02": ["slam"],
-	"mordax": ["pool"], "aci-01": ["pool"], "aci-04": ["pool"],
-	"gravon": ["shield", "slam"],
-	"skarnox": ["slam", "charge", "pool"],
-	"aci-05": ["pool", "slam", "pool"],
+	"falce": ["charge"], "triada": ["charge"], "tenaza": ["charge"],
+	"bastion": ["slam"], "prisma": ["slam"],
+	"abisal": ["pool"], "anemona": ["pool"],
+	"egida": ["shield", "slam"],
+	"monolito": ["slam", "charge", "pool"],
+	"geoda": ["pool", "slam", "pool"],
 }
 const LABELS := {"slam": "GOLPE", "charge": "EMBISTE", "pool": "ESCUPE", "shield": "SE CUBRE"}
 const SKILL_GAP := 4.5             # segundos entre habilidades de un bicho

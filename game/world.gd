@@ -1593,7 +1593,7 @@ var _at_jump_rejected := false     # el autotest suelta la camara para retratar 
 var _at_camera_t := -1.0
 ## Los bichos a los que el autotest les toma retrato de QA (uno por especie).
 static var AT_BESTIARY: Array = _strings(AT_CFG.get("bestiary"),
-	["vex", "vexor", "skarn", "ferox", "skarnox", "gravit", "mordax", "gravon", "vorax", "aci-01", "aci-02", "aci-03", "aci-04", "aci-05"])
+	["tabano", "erizo", "falce", "bastion", "tenaza", "abisal", "triada", "anemona", "prisma", "geoda", "egida", "monolito"])
 var _at_creature := 0
 var _at_relief := -1                      # paso de la prueba del relieve
 var _at_hull_at := PackedFloat32Array()
@@ -2234,7 +2234,7 @@ func _residue_on_unturn(a: PackedFloat32Array, b: PackedFloat32Array, degrees: f
 ## `vex` a `vex` + `vexor` sube la densidad de presa de 15 a 23 en el 1-1, y ya
 ## no hay motivo para exigir una especie concreta — desde que la venta pregunta
 ## al almacen que hay, al bot le sirve cualquier caja.
-static var AT_PREY: Array = _strings(AT_CFG.get("prey"), ["vex", "vexor"])
+static var AT_PREY: Array = _strings(AT_CFG.get("prey"), ["tabano"])
 
 ## Lado de la caja con la que se retrata el casco para la prueba del relieve.
 static var RELIEF_CFG: Dictionary = AT_CFG.get("relief", {})

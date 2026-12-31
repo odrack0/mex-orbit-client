@@ -284,70 +284,70 @@
   "npcs": [
     {
       "_planeta": "VENUS",
-      "code": "aci-01",
+      "code": "anemona",
       "x": 27800,
       "y": 5900,
       "hp": 6000,
       "damage": 190
     },
     {
-      "code": "aci-01",
+      "code": "anemona",
       "x": 28300,
       "y": 4500,
       "hp": 6000,
       "damage": 190
     },
     {
-      "code": "aci-01",
+      "code": "anemona",
       "x": 29900,
       "y": 4500,
       "hp": 6000,
       "damage": 190
     },
     {
-      "code": "aci-01",
+      "code": "anemona",
       "x": 29000,
       "y": 7700,
       "hp": 6000,
       "damage": 190
     },
     {
-      "code": "aci-02",
+      "code": "prisma",
       "x": 31300,
       "y": 6500,
       "hp": 8000,
       "damage": 240
     },
     {
-      "code": "aci-02",
+      "code": "prisma",
       "x": 32700,
       "y": 6700,
       "hp": 8000,
       "damage": 240
     },
     {
-      "code": "aci-02",
+      "code": "prisma",
       "x": 31000,
       "y": 8000,
       "hp": 8000,
       "damage": 240
     },
     {
-      "code": "aci-03",
+      "code": "triada",
       "x": 30150,
       "y": 5650,
       "hp": 10000,
       "damage": 280
     },
     {
-      "code": "aci-03",
+      "code": "triada",
       "x": 31550,
       "y": 4550,
       "hp": 10000,
       "damage": 280
     },
     {
-      "code": "aci-05",
+      "code": "geoda",
       "x": 30800,
       "y": 5000,
       "name": "Matriarca",

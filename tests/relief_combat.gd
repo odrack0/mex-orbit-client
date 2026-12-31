@@ -39,12 +39,12 @@ const EDGE_MARGIN := 70.0
 const EDGE_TOP := 175.0
 
 const DEFAULT_NPCS := [
-	{"code": "vex", "x": 2900, "y": 2300},
-	{"code": "vex", "x": 2650, "y": 1650},
-	{"code": "vexor", "x": 4700, "y": 2560},
-	{"code": "vex", "x": 6050, "y": 2890},
-	{"code": "skarnox", "x": 5000, "y": 1900},
-	{"code": "gravon", "x": 6000, "y": 5300},
+	{"code": "tabano", "x": 2900, "y": 2300},
+	{"code": "tabano", "x": 2650, "y": 1650},
+	{"code": "falce", "x": 4700, "y": 2560},
+	{"code": "tabano", "x": 6050, "y": 2890},
+	{"code": "monolito", "x": 5000, "y": 1900},
+	{"code": "egida", "x": 6000, "y": 5300},
 ]
 
 
@@ -160,7 +160,7 @@ func setup(defs: Array) -> void:
 ## Un bicho del trazado: {code, x, y} y, opcionales, name, hp, damage,
 ## aggressive (false = solo responde si lo atacas) y elite.
 func _spawn(d: Dictionary) -> void:
-	var code := str(d.get("code", "vex"))
+	var code := str(d.get("code", "tabano"))
 	var at := Vector2(float(d.get("x", 0)), float(d.get("y", 0)))
 	var def := AssetDefs.npc(code)
 	var n := Npc.new()

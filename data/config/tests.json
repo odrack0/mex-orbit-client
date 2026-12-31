@@ -79,7 +79,7 @@
   "repro_bone_axis": {
     "_comment": "repro_bone_axis.gd: sobre que eje hay que rotar un hueso. Defaults de --bone, --degrees y --model.",
     "default_bone": "cuerno_izq",
-    "default_model": "res://assets/npcs/vexor.glb",
+    "default_model": "res://assets/npcs/tabano.glb",
     "default_degrees": 30.0,
     "render_size": 512,
     "_extent_min": "Suelo de la extension medida del modelo, por si la caja sale vacia.",
@@ -89,7 +89,7 @@
   },
   "repro_orientation": {
     "_comment": "repro_orientation.gd: hacia donde mira el modelo para cada giro sobre Y.",
-    "default_model": "res://assets/npcs/vexor.glb",
+    "default_model": "res://assets/npcs/tabano.glb",
     "angles_deg": [0, 90, 180, 270],
     "render_size": 410,
     "_camera_size": "Encuadre fijo heredado del Vexor (no se mide del modelo en este repro).",
@@ -98,7 +98,7 @@
   },
   "repro_viewport": {
     "_comment": "repro_viewport.gd: varias entidades con su SubViewport, montadas fuera del arbol como en setup().",
-    "model": "res://assets/npcs/vexor.glb",
+    "model": "res://assets/npcs/tabano.glb",
     "count": 6,
     "_snapshot_times_s": "Instantes en los que se vuelca el viewport 0 a PNG; al ultimo se cierra.",
     "snapshot_times_s": [0.5, 9.0],

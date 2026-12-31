@@ -2002,3 +2002,23 @@ esto sigue, el sitio donde ahorrar es el shader (una sola proyección en lo plan
   desde lejos. El relieve no resuelve eso — es trabajo de cámara o de fondo.
 - **No hay sombras** (G§7): pasar bajo el pecio no oscurece la nave.
 - **No está en ningún nivel de calidad**: no baja ni se apaga con `baja`/`media`.
+
+## Retiro de las especies anteriores (31-dic-2026)
+
+Pedido por el usuario: el cliente se queda solo con las **doce especies hechas por código** (tabano, erizo,
+falce, bastion, tenaza, abisal, triada, anemona, prisma, geoda, egida, monolito). Salieron `data/npcs/` y
+`assets/npcs/` de vex, vexor, skarn, ferox, skarnox, gravit, mordax, gravon, vorax y aci-01…aci-05; sus
+modelos y fichas quedan en `mex-orbit-art` (`source/3d-models/*.glb` y `source/3d-models/fichas-cliente/`).
+En el server, migración `2026.12.31.6`.
+
+Lo que las nombraba y se reapuntó:
+
+- `data/config/autotest.json` (`bestiary`) y los valores de respaldo de `AT_BESTIARY` / `AT_PREY` en `world.gd`.
+- **La demo de relieve** (`data/relief/*.json`, `tests/relief_combat.gd`, `tests/relief_skills.gd`): cada
+  especie retirada se cambió por una nueva de papel parecido — vex→tabano, vexor→falce, skarn→bastion,
+  skarnox→monolito, mordax→abisal, vorax→tenaza, gravit→erizo, gravon→egida, ferox→triada, aci-01→anemona,
+  aci-02→prisma, aci-03→triada, aci-04→abisal, aci-05→geoda. Los `KITS` de habilidades siguen ese reparto.
+  **Sin probar en vivo**: solo se comprobó que los JSON cargan.
+- Los `default_model` de `repro_bone_axis`, `repro_orientation` y `repro_viewport` (`data/config/tests.json`
+  y sus `.gd`): del Vexor al Tábano. Ojo: el Tábano no tiene esqueleto, así que `repro_bone_axis` necesita
+  `--model` de algo rigueado. `tests/vexor.glb` y `tests/vexor-cola.glb` (fixtures del banco) se quedan.
