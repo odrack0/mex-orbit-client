@@ -1,5 +1,5 @@
 {
-  "_comment": "Abisal-12: un bicho de quitina dentro de una coraza. Cabeza con dos garras y dientes a proa, anillo blindado con cinco modulos y dos aletas, cuello de tendones con cuatro mangueras, vaina de popa con dos toberas. Modelado por codigo en Blender (mex-orbit-art/tools/abisal-volumenes.py), no generado. Solo en el bestiario: sin alta en npc_catalog.",
+  "_comment": "Abisal-12: un bicho de quitina dentro de una coraza. Cabeza con dos garras y dientes a proa, anillo blindado con cinco modulos y dos aletas, cuello de tendones con cuatro mangueras, vaina de popa con dos toberas. Modelado por codigo en Blender (mex-orbit-art/tools/abisal-volumenes.py), no generado. En npc_catalog desde la migracion 2026.12.30.4 (3 en el 1-1, stats provisionales).",
   "code": "abisal",
   "_screen_size": "PROVISIONAL: 200 px de la punta de las garras a las toberas (los ACI van de 150 a 190). Es largo y estrecho: con menos, el cuello no se lee.",
   "screen_size": 200,
