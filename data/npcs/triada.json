@@ -1,0 +1,25 @@
+{
+  "_comment": "Triada-13: bicho de simetria triple. Cuerpo de piel verde con un ojo naranja arriba, tentaculos colgando y un pico; tres brazos a 120 grados que acaban en acople de hierro, marco triangular hueco y dos canones. Modelado por codigo en Blender (mex-orbit-art/tools/triada-volumenes.py), no generado. Solo en el bestiario: sin alta en npc_catalog.",
+  "code": "triada",
+  "_screen_size": "PROVISIONAL: 190 px de ancho (de canon a canon; los ACI van de 150 a 190).",
+  "screen_size": 190,
+  "click_radius": 60,
+  "_spin": "steps 0 = giro continuo. 70 grados/s: no tiene una proa clara (tres brazos iguales), gira despacio.",
+  "turn": {
+    "steps": 0,
+    "deg_per_sec": 70
+  },
+  "_pulse": "Respiracion (mode wave) de lo que emite: el iris del ojo y las motas amarillas de la piel. El minimo no lo apaga. Maximo 2.4 y no 3.0: con mas, el naranja del iris se va a amarillo. Ciclo 3.0 s (wings.cycle).",
+  "pulse": {
+    "mode": "wave",
+    "min_intensity": 0.5,
+    "max_intensity": 2.4,
+    "sharpness": 1.6
+  },
+  "_wings": "Sin esqueleto: solo el reloj del pulso.",
+  "wings": {
+    "cycle": 3.0
+  },
+  "_model": "Malla por codigo del 30-dic-2026: 2 390 tris, una pieza, un material con 4 mapas de 1024 horneados. Un brazo a -Z sin giro extra. Pivote en el centro de la caja: el ojo queda algo a proa. Sin marcadores. Diales: ver README de arte.",
+  "model": "res://assets/npcs/triada.glb"
+}
