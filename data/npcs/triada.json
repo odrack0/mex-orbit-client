@@ -1,5 +1,5 @@
 {
-  "_comment": "Triada-13: bicho de simetria triple. Cuerpo de piel verde con un ojo naranja arriba, tentaculos colgando y un pico; tres brazos a 120 grados que acaban en acople de hierro, marco triangular hueco y dos canones. Modelado por codigo en Blender (mex-orbit-art/tools/triada-volumenes.py), no generado. Solo en el bestiario: sin alta en npc_catalog.",
+  "_comment": "Triada-13: bicho de simetria triple. Cuerpo de piel verde con un ojo naranja arriba, tentaculos colgando y un pico; tres brazos a 120 grados que acaban en acople de hierro, marco triangular hueco y dos canones. Modelado por codigo en Blender (mex-orbit-art/tools/triada-volumenes.py), no generado. En npc_catalog desde la migracion 2026.12.30.5 (3 en el 1-1, stats provisionales).",
   "code": "triada",
   "_screen_size": "PROVISIONAL: 190 px de ancho (de canon a canon; los ACI van de 150 a 190).",
   "screen_size": 190,
