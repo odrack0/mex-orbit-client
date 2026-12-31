@@ -20,6 +20,6 @@
   "wings": {
     "cycle": 2.6
   },
-  "_model": "Malla por codigo del 31-dic-2026: 2 016 tris, una malla, un material con 4 mapas de 1024 horneados. Frente (el escudo) a -Z sin giro extra. Sin marcadores. Diales: ver README de arte.",
+  "_model": "Malla por codigo del 31-dic-2026 (2.a pasada): 2 188 tris, una malla, un material con 4 mapas de 1024 horneados. Frente (el escudo) a -Z sin giro extra. Sin marcadores. Diales: ver README de arte.",
   "model": "res://assets/npcs/egida.glb"
 }
