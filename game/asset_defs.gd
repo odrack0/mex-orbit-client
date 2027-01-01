@@ -45,7 +45,7 @@ static var _MEASURE_CAMERA: Dictionary = CFG.get("measure_camera", {})
 ##
 ## LA LUZ DEL display3D (dictamen 31-ago-2026: "tal cual DarkOrbit 3D, pero en
 ## Godot"). Los defaults del XML <light> del original: color BLANCO, diffuse 1,
-## specular 0.7, tilt 100, pan 35 — es LA luz de los mapas 3D y bania naves,
+## specular 0.7, tilt 100 (aqui 125 desde el 31-dic-2026, ver lighting.json), pan 35 — es LA luz de los mapas 3D y bania naves,
 ## bichos y props de fondo por igual. El cian 0.8 anterior venia de otro rincon
 ## del legacy y despegaba los props del ambiente. OJO homologacion: cambiar esto
 ## descalibra el horneado de media (HORNO_SOL); media se rehornea despues.
@@ -53,7 +53,7 @@ static var WORLD_LIGHT_COLOR: Color = color(_WORLD_LIGHT.get("color", ""), Color
 static var WORLD_LIGHT_ENERGY: float = num(_WORLD_LIGHT, "energy", 1.0)
 static var WORLD_LIGHT_SPECULAR: float = num(_WORLD_LIGHT, "specular", 0.7)
 ## Direccion por la formula esferica del original (la de su camara/luz):
-## offset = (sin t sin p, -cos t, -sin t cos p) con t=tilt 100, p=pan 35,
+## offset = (sin t sin p, -cos t, -sin t cos p) con t=tilt (100 en el original, 125 aqui), p=pan 35,
 ## apuntando al origen y con la z espejada a Godot.
 static var WORLD_LIGHT_TILT: float = num(_WORLD_LIGHT, "tilt", 100.0)
 static var WORLD_LIGHT_PAN: float = num(_WORLD_LIGHT, "pan", 35.0)

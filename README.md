@@ -1582,8 +1582,9 @@ Lecciones de montarla, cada una costó una captura fea:
   triplanar salían como fotos de asteroides pegadas al suelo. La roca es procedural
   (`_rock_texture`: ruido enlosable por una rampa de tres tonos, `colors`), a dos escalas para
   romper la repetición.
-- **La luz del mundo llega casi horizontal** (tilt 100: está pensada para naves vistas de lado) y
-  una meseta plana recibe ~17 %. El terreno lleva un relleno cenital propio (`top_fill` 0,35). Es
+- **La luz del mundo llegaba casi horizontal** (tilt 100: está pensada para naves vistas de lado) y
+  una meseta plana recibía ~17 % (desde el 31-dic-2026 el tilt es 125 y recibe ~57 %: ver «El sol
+  del mundo, más alto»; el `top_fill` no se ha vuelto a calibrar). El terreno lleva un relleno cenital propio (`top_fill` 0,35). Es
   una desviación consciente de «una sola luz para todo»: si esto sigue, hay que decidirla de verdad.
 - **Las bocas se abren prolongando el eje** (`mouth_extend`) solo para la zanja, no para el macizo;
   si no, cada extremo del trazado cierra en fondo de saco.
@@ -2022,3 +2023,24 @@ Lo que las nombraba y se reapuntó:
 - Los `default_model` de `repro_bone_axis`, `repro_orientation` y `repro_viewport` (`data/config/tests.json`
   y sus `.gd`): del Vexor al Tábano. Ojo: el Tábano no tiene esqueleto, así que `repro_bone_axis` necesita
   `--model` de algo rigueado. `tests/vexor.glb` y `tests/vexor-cola.glb` (fixtures del banco) se quedan.
+
+## El sol del mundo, más alto (31-dic-2026)
+
+`lighting.json` → `world_light.tilt` pasa de **100 a 125**. Es una desviación consciente del original
+(los mapas 3D de DarkOrbit traen 100), pedida por el usuario tras verlo medido.
+
+**Por qué.** A 100 el sol cian entra casi rasante: una cara que mira hacia arriba recibe ~17 % de su luz
+y queda iluminada casi solo por el ambiente naranja (`ff855c` a 0,55). Las naves por código son casi todo
+caras planas que miran arriba, y su acero claro salía pardo o cobre aunque el albedo fuera gris frío. A
+125 esa cara recibe ~57 %.
+
+**Medido** con la Ascua base en el juego (relación rojo/azul de la hoja clara; 1,00 es gris neutro):
+luz de antes 1,24 · ambiente `ffa685` con el sol de antes 1,01 (neutro, aún rosado por un lado) ·
+**tilt 125: 0,82** (plata fría). Se eligió el tilt porque conserva el par cian/naranja del mapa.
+
+**Revisado** con el bestiario en ALTA antes y después: los 12 NPC conservan su lectura, algo más fríos
+(rojo/azul baja entre un 3 % y un 14 %; luminancia ±4 %, salvo el Erizo −11 % y la Geoda +7 %). Estación y
+portal, sin cambio visible. Autotest completo OK.
+
+**Sin revisar:** el relleno cenital del terreno (`top_fill` 0,35) se calibró contra el sol rasante, y los
+mapas que no son el 1-1.

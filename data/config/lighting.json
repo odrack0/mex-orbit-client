@@ -8,9 +8,9 @@
     "_energy": "El original trae diffuse 0.8, pero ese 0.8 vive en Away3D sin tonemap filmico ni rim: portado tal cual dejaba la escena un 6% mas oscura que antes (medido en el bestiario, 5-sep). Se queda en 1.0 — el par frio/calido del color es lo que si portamos.",
     "specular": 0.7,
     "_specular": "El original trae specular 1.1, pero ese numero alimenta el BasicSpecularMethod de Away3D, no un material PBR con roughness_scale/metallic_scale encima: NO es portable. Se queda en 0.7 hasta que haya motivo medido para moverlo; si los metales se ven apagados, el sitio es metallic_scale o reflection_sky.",
-    "tilt": 100.0,
+    "tilt": 125.0,
     "pan": 35.0,
-    "_tilt": "Direccion por la formula esferica del original: offset = (sin t sin p, -cos t, -sin t cos p) con t = tilt y p = pan, apuntando al origen y con la z espejada a Godot.",
+    "_tilt": "125 y NO el 100 del original (31-dic-2026): a 100 el sol llega casi rasante, una cara que mira arriba recibe ~17 % y la ilumina casi solo el ambiente naranja, asi que los metales claros de las naves por codigo salian pardos (rojo/azul 1,24 en la hoja de la Ascua). A 125 recibe ~57 % y sale plata fria (0,82). Revisado con los 12 NPC, la estacion y el portal. Direccion por la formula esferica del original: offset = (sin t sin p, -cos t, -sin t cos p) con t = tilt y p = pan, apuntando al origen y con la z espejada a Godot.",
     "ambient_color": "ff855c",
     "ambient": 0.55,
     "_ambient": "El AMBIENTE del display3D (0xFF855C a 0.5 en el original). Aqui a 0.55, elegido midiendo el bestiario a 0.2 / 0.4 / 0.55 / 0.7 (5-sep): con 0.2 la cara en sombra se hundia — 9 de 15 de nuestros assets tienen base color con luminancia mediana 0.13-0.22 y el unico relleno es este. A 0.4 el key cian se comia la saturacion (0.241 contra 0.268 del original); a 0.55 vuelve a 0.264 y los bichos oscuros (vexor, skarnox, mordax) recuperan forma; a 0.7 tine de crema los albedos neutros como el aci-01. Las diferencias de LUMINANCIA entre 0.4 y 0.55 quedaron dentro del ruido entre corridas: lo que se midio limpio fue la calidez y la saturacion."
