@@ -1,5 +1,5 @@
 {
-  "_comment": "Ascua Polar (diseno polar: plata clara, placas y aletas azul marino con rosa de los vientos y tira de luz cian). La Ascua es UNA geometria con tres disenos (ascua, ascua_fuego, ascua_polar): la malla es identica y solo cambia la pintura. Modelada por codigo en Blender (mex-orbit-art/tools/ascua-volumenes.py, DISENO=base|fuego|polar). SIN alta en el server todavia: esta ficha no la usa ninguna cuenta.",
+  "_comment": "Ascua Polar (diseno polar: plata clara, placas y aletas azul marino con rosa de los vientos y tira de luz cian). La Ascua es UNA geometria con tres disenos (ascua, ascua_fuego, ascua_polar): la malla es identica y solo cambia la pintura. Modelada por codigo en Blender (mex-orbit-art/tools/ascua-volumenes.py, DISENO=base|fuego|polar). Alta en dev: migracion 2026.12.31.9 (cada diseno es una nave del catalogo, provisional; numeros de la Phoenix).",
   "code": "ascua_polar",
   "_model": "Malla por codigo del 31-dic-2026: 1 600 tris (2.a pasada: hombros, hojas en placas escalonadas, costilla interior), una malla, un material con 4 mapas de 1024 horneados. Proa a -Z sin giro extra. Pivote en el centro de la caja. Marcadores en el GLB: tobera_1 / tobera_2 (su escala es el ancho de la boca) y canon_izq / canon_der (los dos en la boca del unico canon). Diales: ver README de arte.",
   "model": "res://assets/ships/ascua_polar.glb",
