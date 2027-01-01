@@ -1,7 +1,7 @@
 {
   "_comment": "Ascua (diseno base: solo metales, hojas de acero claro y placas de carbono). La Ascua es UNA geometria con tres disenos (ascua, ascua_fuego, ascua_polar): la malla es identica y solo cambia la pintura. Modelada por codigo en Blender (mex-orbit-art/tools/ascua-volumenes.py, DISENO=base|fuego|polar). SIN alta en el server todavia: esta ficha no la usa ninguna cuenta.",
   "code": "ascua",
-  "_model": "Malla por codigo del 31-dic-2026: 1 172 tris, una malla, un material con 4 mapas de 1024 horneados. Proa a -Z sin giro extra. Pivote en el centro de la caja. Marcadores en el GLB: tobera_1 / tobera_2 (su escala es el ancho de la boca) y canon_izq / canon_der (los dos en la boca del unico canon). Diales: ver README de arte.",
+  "_model": "Malla por codigo del 31-dic-2026: 1 600 tris (2.a pasada: hombros, hojas en placas escalonadas, costilla interior), una malla, un material con 4 mapas de 1024 horneados. Proa a -Z sin giro extra. Pivote en el centro de la caja. Marcadores en el GLB: tobera_1 / tobera_2 (su escala es el ancho de la boca) y canon_izq / canon_der (los dos en la boca del unico canon). Diales: ver README de arte.",
   "model": "res://assets/ships/ascua.glb",
   "_screen_size": "PROVISIONAL: el mismo tamano que la Phoenix (141).",
   "screen_size": 141,
