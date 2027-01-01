@@ -1,0 +1,13 @@
+{
+  "_comment": "Saeta Fuego (diseno fuego: casco negro, llamas en el morro y en las placas, cabina ambar, motores con aro naranja). La Saeta es UNA geometria con tres disenos (saeta, saeta_fuego, saeta_polar): la malla es identica y solo cambia la pintura. Modelada por codigo en Blender (mex-orbit-art/tools/saeta-volumenes.py, DISENO=base|fuego|polar). SIN alta en el server todavia: esta ficha no la usa ninguna cuenta.",
+  "code": "saeta_fuego",
+  "_model": "Malla por codigo del 31-dic-2026: 2 168 tris, una malla, un material con 4 mapas de 1024 horneados. Proa a -Z sin giro extra. Pivote en el centro de la caja. Marcadores en el GLB: tobera_1..4 (dos motores apilados por lado; su escala es el ancho de la boca) y canon_izq / canon_der (entre las dos bocas de cada barquilla). Diales: ver README de arte.",
+  "model": "res://assets/ships/saeta_fuego.glb",
+  "_screen_size": "PROVISIONAL: el mismo tamano que la Phoenix (141).",
+  "screen_size": 141,
+  "click_radius": 48,
+  "_trail": "Solo LLAMA por tobera; de engine_trail se usa el color.",
+  "engine_trail": {
+    "color": "FF8A2E"
+  }
+}
